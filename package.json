@@ -1,8 +1,8 @@
 {
-  "name": "mcp-delphi",
+  "name": "@iflow-mcp/mcp-delphi",
   "version": "1.0.0",
   "type": "module",
-  "private": false,
+  
   "description": "An MCP (Model Context Protocol) server exposing tools to build and clean Delphi projects (.dproj/.groupproj) via MSBuild on Windows.",
   "license": "MIT",
   "keywords": [
